@@ -1,2 +1,7 @@
-# practicas-python-2smr
-Prácticas de Python de 2.º SMR.
+# Prácticas de Python - 2.º SMR
+Repositorio con mis ejercicios de Python.
+
+## Autor
+Samuel Diego
+
+
